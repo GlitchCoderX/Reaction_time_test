@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your reaction time with this fun online game. Press space when the screen turns green and see how fast you are!">
+  <meta name="keywords" content="reaction time tester, online reflex test, reaction speed game">
+  <title>Reaction Time Tester</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="bodyblack">
+  <div class="app">
+    <header class="card">
+      <h1>Reaction Time Tester</h1>
+      <p>Press <strong>space</strong> or <strong>click</strong> when the screen turns green!</p>
+    </header>
+
+    <div class="card stage idle" id="stage" tabindex="0">
+      <div class="msg">Click or press Space to start</div>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="startBtn">Start</button>
+      <button class="btn secondary" id="resetBtn">Reset</button>
+      <div class="hint">Tip: Use Space or Enter too!</div>
+    </div>
+
+    <div class="card stats">
+      <div class="stat">
+        <div class="label">Last</div>
+        <div class="value" id="last">–</div>
+      </div>
+      <div class="stat">
+        <div class="label">Best</div>
+        <div class="value" id="best">–</div>
+      </div>
+      <div class="stat">
+        <div class="label">Average</div>
+        <div class="value" id="avg">–</div>
+      </div>
+      <div class="stat">
+        <div class="label">Attempts</div>
+        <div class="value" id="count">0</div>
+      </div>
+      <div class="stat">
+        <div class="label">Rating</div>
+        <div class="value" id="rating">–</div>
+      </div>
+    </div>
+
+    <div class="card chart">
+      <svg id="chart"></svg>
+    </div>
+
+    <div class="card list">
+      <table>
+        <thead>
+          <tr><th>#</th><th>Time (ms)</th></tr>
+        </thead>
+        <tbody id="history"></tbody>
+      </table>
+    </div>
+
+    <div class="ad-slot">
+      <!-- Example ad slot -->
+      <p>Your Ad Could Be Here</p>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ | <a href="">Learn More</a></p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+/* ===== Reaction Time Tester Styles ===== */
+:root{
+  --bg: #0f172a;
+  --panel: #111827;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #22d3ee;
+  --shadow: 0 10px 20px rgba(0,0,0,.25), 0 2px 6px rgba(0,0,0,.15);
+  --radius: 20px;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body{
+  margin:0; font-family: ui-sans-serif, system-ui, Segoe UI, Roboto;
+  background: radial-gradient(1200px 500px at 50% -100px, #1f2937 0%, var(--bg) 60%);
+  color: var(--text);
+  display: grid; place-items: center;
+  padding: 24px;
+}
+
+#bodyblack{background-color: #0e1420;}
+.app{ width: min(900px, 100%); display: grid; gap: 18px; }
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+header.card{ padding: 22px 22px 6px; }
+header h1{ margin:0; font-size: 28px; }
+header p{ margin: 6px 0 0; color: var(--muted); }
+
+.stage{
+  aspect-ratio: 16/9; min-height: 260px;
+  display: grid; place-items: center;
+  text-align: center; cursor: pointer; user-select: none;
+  transition: background-color .25s ease;
+}
+.stage.idle{ background: #0b1220; width: 350px; }
+.stage.wait{ background: #1f2937; width: 350px;}
+.stage.go{ background: #08c554; width: 350px;} /* bright green */
+.stage.too-soon{ background: #3b0b0b; }
+.stage .msg{ font-size: 22px; padding: 10px 16px; border-radius: 12px; background: rgba(0,0,0,.3); }
+
+.controls{ display:flex; justify-content: space-between; padding: 14px; }
+.btn{ border:0; border-radius: 20px; padding: 10px 16px; background: var(--accent); color: #00343c; font-weight: 600; cursor: pointer; }
+.btn.secondary{ background: transparent; border: 1px solid rgba(255,255,255,.2); color: var(--text); }
+
+.stats{ display:grid; grid-template-columns: repeat(5,1fr); padding: 16px; gap: 12px; }
+.stat{ text-align: center; background: rgba(255,255,255,.04); border-radius: 12px; padding: 12px; }
+.stat .label{ font-size: 12px; color: var(--muted); }
+.stat .value{ font-size: 22px; }
+
+.list{ padding: 12px; }
+.list table{ width:100%; border-collapse: collapse; background: #1e293b; color: #f1f5f9; border-radius: 8px; }
+.list th{ background: #334155; padding: 8px; text-align:left; }
+.list td{ padding: 8px; border-top: 1px solid #475569; }
+.list tr:nth-child(even){ background: #273449; }
+
+.chart{ height: 80px; padding: 8px; }
+.chart svg{ width:100%; height:100%; }
+
+.ad-slot{ background:#1e293b; text-align:center; padding:20px; margin-top:20px; border-radius:12px; color:var(--muted); }
+
+footer{ text-align:center; color: var(--muted); font-size: 12px; padding: 10px; }
